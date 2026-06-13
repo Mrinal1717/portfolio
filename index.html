@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Mrinal Jain - Engineering student, developer, and designer from Jodhpur, India.">
+  <meta name="keywords" content="Mrinal Jain, Portfolio, Developer, C Programming, Jodhpur, Engineering Student">
+  <meta name="author" content="Mrinal Jain">
+  <title>Mrinal Jain | Personal Portfolio</title>
+  
+  <!-- FontAwesome for Premium Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Local Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header id="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo" id="logo-link">
+        <span>M</span>J
+      </a>
+      
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle Navigation Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active" id="nav-home">Home</a></li>
+        <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+        <li><a href="#skills" class="nav-link" id="nav-skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" id="nav-projects">Projects</a></li>
+        <li><a href="#experience" class="nav-link" id="nav-experience">Experience</a></li>
+        <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-greeting">Welcome to my space</p>
+      <h1 class="hero-name">Mrinal Jain</h1>
+      <h2 class="hero-title" id="typed-text-container">
+        I am <span id="typed-text"></span><span class="cursor">|</span>
+      </h2>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn btn-primary" id="btn-hero-contact">Get In Touch</a>
+        <a href="#projects" class="btn btn-secondary" id="btn-hero-projects">View Work</a>
+      </div>
+    </div>
+    
+    <a href="#about" class="scroll-indicator" id="scroll-indicator-link">
+      <span>Discover</span>
+      <div class="mouse">
+        <div class="wheel"></div>
+      </div>
+    </a>
+  </section>
+
+  <!-- About Section -->
+  <section class="about reveal" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Biography</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      
+      <div class="about-grid">
+        <div class="about-text">
+          <h3>Driven by Logic, Inspired by Design</h3>
+          <p>
+            I am a passionate Engineering student based in Jodhpur, Rajasthan. 
+            My technical focus lies in low-level systems programming using the C language, combined with a growing interest in web technologies, modern developer tools, and AI-assisted automation.
+          </p>
+          <p>
+            Whether participating in intense college coding club hackathons, exploring the intricacies of operating systems, or refining user interfaces, I thrive on building efficient solutions to complex problems.
+          </p>
+          
+          <div class="about-info-grid">
+            <div class="info-item">
+              <span class="info-label">Location</span>
+              <span class="info-value">Jodhpur, Rajasthan, India</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Education</span>
+              <span class="info-value">B.E. / B.Tech (2023 - Present)</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Specialization</span>
+              <span class="info-value">Computer Science & IT</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Interests</span>
+              <span class="info-value">Systems, Graphic Design & AI</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="about-visual">
+          <div class="about-frame">
+            <div class="about-frame-content">
+              <div class="about-frame-icon">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <p class="about-frame-text">Coding & Tech</p>
+              <p class="about-frame-sub">Developing robust code and modern visual interfaces.</p>
+            </div>
+          </div>
+          <div class="about-frame-decor"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills reveal" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Expertise</span>
+        <h2 class="section-title">Skills & Interests</h2>
+      </div>
+      
+      <div class="skills-grid">
+        <div class="skills-column">
+          <h3>Technical Skills</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">C Programming (Beginner/Intermediate)</span>
+                <span class="skill-percentage">75%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percentage="75%"></div>
+              </div>
+            </div>
+            
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">HTML5 & CSS3 (Web Styling)</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percentage="80%"></div>
+              </div>
+            </div>
+            
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">JavaScript & DOM Manipulation</span>
+                <span class="skill-percentage">70%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percentage="70%"></div>
+              </div>
+            </div>
+            
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Linux & Git Version Control</span>
+                <span class="skill-percentage">65%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percentage="65%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="skills-column">
+          <h3>Creative & Academic Interests</h3>
+          <div class="interests-grid">
+            <div class="interest-card">
+              <div class="interest-icon">
+                <i class="fa-solid fa-compass-drafting"></i>
+              </div>
+              <h4 class="interest-title">Logo & Graphic Design</h4>
+              <p class="interest-desc">Designing professional logos, UI banners, and brand layouts utilizing modern AI-based tools.</p>
+            </div>
+            
+            <div class="interest-card">
+              <div class="interest-icon">
+                <i class="fa-solid fa-chart-line"></i>
+              </div>
+              <h4 class="interest-title">Macro-Economics</h4>
+              <p class="interest-desc">Keenly studying Indian state-level economic dynamics, industrial output, and natural resources.</p>
+            </div>
+            
+            <div class="interest-card">
+              <div class="interest-icon">
+                <i class="fa-solid fa-laptop-code"></i>
+              </div>
+              <h4 class="interest-title">Coding Clubs</h4>
+              <p class="interest-desc">Collaborating on competitive hacking, syntax debugging sprints, and tech community events.</p>
+            </div>
+            
+            <div class="interest-card">
+              <div class="interest-icon">
+                <i class="fa-solid fa-robot"></i>
+              </div>
+              <h4 class="interest-title">AI & Productivity</h4>
+              <p class="interest-desc">Leveraging Large Language Models and prompt architectures for software acceleration and design.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects reveal" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Showcase</span>
+        <h2 class="section-title">Recent Projects</h2>
+      </div>
+      
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card">
+          <div>
+            <div class="project-header">
+              <div class="project-icon-box">
+                <i class="fa-solid fa-terminal"></i>
+              </div>
+              <span class="project-year">2024</span>
+            </div>
+            <h3 class="project-title">Custom C Shell Emulator</h3>
+            <p class="project-description">
+              A minimalist command-line shell interface written entirely in C. Supports core Linux commands, input/output redirection, environment variable parsing, and execution of concurrent system processes.
+            </p>
+          </div>
+          <div>
+            <div class="project-tags">
+              <span class="project-tag">C Language</span>
+              <span class="project-tag">Linux API</span>
+              <span class="project-tag">Systems</span>
+            </div>
+            <a href="https://github.com" target="_blank" class="project-link" id="project-link-1">
+              View Code Repository <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Project 2 -->
+        <div class="project-card">
+          <div>
+            <div class="project-header">
+              <div class="project-icon-box">
+                <i class="fa-solid fa-palette"></i>
+              </div>
+              <span class="project-year">2025</span>
+            </div>
+            <h3 class="project-title">AI Logo Design Platform</h3>
+            <p class="project-description">
+              A web-based interface that leverages open API visual generators to produce high-resolution logo mocks. Users can specify layout configurations, theme colors, and semantic tags to receive stylized vector graphics.
+            </p>
+          </div>
+          <div>
+            <div class="project-tags">
+              <span class="project-tag">HTML5 / CSS3</span>
+              <span class="project-tag">JavaScript</span>
+              <span class="project-tag">AI Tools</span>
+            </div>
+            <a href="https://github.com" target="_blank" class="project-link" id="project-link-2">
+              View Code Repository <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="experience reveal" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Chronology</span>
+        <h2 class="section-title">Experience & Activities</h2>
+      </div>
+      
+      <div class="timeline">
+        <!-- Timeline Item 1 -->
+        <div class="timeline-item">
+          <div class="timeline-badge">
+            <i class="fa-solid fa-users"></i>
+          </div>
+          <div class="timeline-panel">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Coding Club Core Member</h3>
+                <h4 class="timeline-org">University Technical Society, Jodhpur</h4>
+              </div>
+              <span class="timeline-date">2023 - Present</span>
+            </div>
+            <div class="timeline-body">
+              <ul>
+                <li>Organized weekly programming tutorials on sorting algorithms, basic memory layout, and C pointer safety for junior peers.</li>
+                <li>Coordinated campus competitive programming challenges, testing submissions and creating algorithmic puzzle descriptions.</li>
+                <li>Collaborated in hackathons to implement microservices and design interactive presentation websites.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact reveal" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Connect</span>
+        <h2 class="section-title">Contact Me</h2>
+      </div>
+      
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Let's Collaborate</h3>
+          <p>
+            I am actively looking for on-site or hybrid opportunities (internships, fellowships, or junior roles) in and around Jodhpur, Rajasthan. 
+            If you want to discuss a software project, collaborate on system designs, or talk economics, feel free to drop a message!
+          </p>
+          
+          <div class="contact-details">
+            <div class="contact-method">
+              <div class="contact-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <h4 class="contact-meta-title">Email</h4>
+                <a href="mailto:mrinaljain@example.com" class="contact-meta-value" id="contact-email-link">mrinaljain@example.com</a>
+              </div>
+            </div>
+            
+            <div class="contact-method">
+              <div class="contact-icon">
+                <i class="fa-solid fa-map-location-dot"></i>
+              </div>
+              <div>
+                <h4 class="contact-meta-title">Location</h4>
+                <span class="contact-meta-value">Jodhpur, Rajasthan, India</span>
+              </div>
+            </div>
+            
+            <div class="contact-method">
+              <div class="contact-icon">
+                <i class="fa-brands fa-linkedin"></i>
+              </div>
+              <div>
+                <h4 class="contact-meta-title">LinkedIn</h4>
+                <a href="https://linkedin.com/in/mrinal-jain-2ab770365" target="_blank" class="contact-meta-value" id="contact-linkedin-link">linkedin.com/in/mrinal-jain</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <input type="text" id="form-name" class="form-input" placeholder=" " required>
+            <label for="form-name" class="form-label">Full Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="form-email" class="form-input" placeholder=" " required>
+            <label for="form-email" class="form-label">Email Address</label>
+          </div>
+          <div class="form-group">
+            <textarea id="form-message" class="form-input" placeholder=" " required></textarea>
+            <label for="form-message" class="form-label">Your Message</label>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; border: none;" id="btn-submit-form">
+            Send Message &nbsp;<i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container footer-content">
+      <a href="#home" class="footer-logo" id="footer-logo-link">MRINAL JAIN</a>
+      
+      <div class="footer-links">
+        <a href="https://linkedin.com/in/mrinal-jain-2ab770365" target="_blank" class="footer-link" aria-label="LinkedIn Profile" id="footer-linkedin">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+        <a href="mailto:mrinaljain@example.com" class="footer-link" aria-label="Email Address" id="footer-email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a href="https://github.com" target="_blank" class="footer-link" aria-label="GitHub Profile" id="footer-github">
+          <i class="fa-brands fa-github"></i>
+        </a>
+      </div>
+      
+      <p class="copyright">&copy; 2026 Mrinal Jain. Designed with premium dark & gold aesthetics.</p>
+    </div>
+  </footer>
+
+  <!-- Local Script File -->
+  <script src="script.js"></script>
+</body>
+</html>
